@@ -1,0 +1,74 @@
+@media (max-width: 480px){
+
+  .topbar{
+    padding: 10px 0;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .logo img{
+    height: 28px;
+  }
+
+  #iconomenu{
+    display: block;
+    color: #6cb500;
+    font-size: 26px;
+    line-height: 1;
+    padding: 6px;
+  }
+
+  .menu{
+    display: none;
+    flex-direction: column;
+    width: min(92vw, 380px);
+    margin: 12px auto 0;
+    background: #f3f3f3;
+    border-radius: 14px;
+    padding: 12px 14px;
+    box-shadow: 0 10px 24px rgba(0,0,0,.08);
+  }
+
+  .menu a{
+    display: block;
+    color: #333;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 14px 8px;
+    border-bottom: 2px dotted #333;
+  }
+
+  .hero_overlay{
+    align-items: flex-end;
+    padding-bottom: 18px;
+  }
+
+  .hero_overlay h1{
+    font-size: clamp(20px, 7.5vw, 34px);
+    line-height: 1.2;
+    max-width: 95% !important;
+  }
+
+  .servicios{
+    padding: 28px 0 40px;
+  }
+
+  .servicios_titulos h2{
+    font-size: 26px;
+  }
+
+  .cards{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .card{
+    padding: 24px 18px;
+    border-radius: 14px;
+  }
+
+  .icono img{
+    max-width: 64px;
+  }
+}
